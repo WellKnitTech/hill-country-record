@@ -1,0 +1,121 @@
+[
+  {
+    "id": "kerr-county",
+    "name": "Kerr County",
+    "priority": 0,
+    "scope_source": "Hill Country Alliance 17-county list (t_fefe0169)",
+    "status": "active"
+  },
+  {
+    "id": "travis-county",
+    "name": "Travis County",
+    "priority": 1,
+    "scope_source": "Hill Country Alliance 17-county list (t_fefe0169)",
+    "status": "planned"
+  },
+  {
+    "id": "kendall-county",
+    "name": "Kendall County",
+    "priority": 2,
+    "scope_source": "Hill Country Alliance 17-county list (t_fefe0169)",
+    "status": "planned"
+  },
+  {
+    "id": "hays-county",
+    "name": "Hays County",
+    "priority": 3,
+    "scope_source": "Hill Country Alliance 17-county list (t_fefe0169)",
+    "status": "planned"
+  },
+  {
+    "id": "comal-county",
+    "name": "Comal County",
+    "priority": 4,
+    "scope_source": "Hill Country Alliance 17-county list (t_fefe0169)",
+    "status": "planned"
+  },
+  {
+    "id": "gillespie-county",
+    "name": "Gillespie County",
+    "priority": 5,
+    "scope_source": "Hill Country Alliance 17-county list (t_fefe0169)",
+    "status": "planned"
+  },
+  {
+    "id": "burnet-county",
+    "name": "Burnet County",
+    "priority": 6,
+    "scope_source": "Hill Country Alliance 17-county list (t_fefe0169)",
+    "status": "planned"
+  },
+  {
+    "id": "bandera-county",
+    "name": "Bandera County",
+    "priority": 7,
+    "scope_source": "Hill Country Alliance 17-county list (t_fefe0169)",
+    "status": "planned"
+  },
+  {
+    "id": "blanco-county",
+    "name": "Blanco County",
+    "priority": 8,
+    "scope_source": "Hill Country Alliance 17-county list (t_fefe0169)",
+    "status": "planned"
+  },
+  {
+    "id": "llano-county",
+    "name": "Llano County",
+    "priority": 9,
+    "scope_source": "Hill Country Alliance 17-county list (t_fefe0169)",
+    "status": "planned"
+  },
+  {
+    "id": "bexar-county",
+    "name": "Bexar County",
+    "priority": 10,
+    "scope_source": "Hill Country Alliance 17-county list (t_fefe0169)",
+    "status": "planned"
+  },
+  {
+    "id": "edwards-county",
+    "name": "Edwards County",
+    "priority": 11,
+    "scope_source": "Hill Country Alliance 17-county list (t_fefe0169)",
+    "status": "planned"
+  },
+  {
+    "id": "kimble-county",
+    "name": "Kimble County",
+    "priority": 12,
+    "scope_source": "Hill Country Alliance 17-county list (t_fefe0169)",
+    "status": "planned"
+  },
+  {
+    "id": "mason-county",
+    "name": "Mason County",
+    "priority": 13,
+    "scope_source": "Hill Country Alliance 17-county list (t_fefe0169)",
+    "status": "planned"
+  },
+  {
+    "id": "medina-county",
+    "name": "Medina County",
+    "priority": 14,
+    "scope_source": "Hill Country Alliance 17-county list (t_fefe0169)",
+    "status": "planned"
+  },
+  {
+    "id": "real-county",
+    "name": "Real County",
+    "priority": 15,
+    "scope_source": "Hill Country Alliance 17-county list (t_fefe0169)",
+    "status": "planned"
+  },
+  {
+    "id": "uvalde-county",
+    "name": "Uvalde County",
+    "priority": 16,
+    "scope_source": "Hill Country Alliance 17-county list (t_fefe0169)",
+    "status": "planned"
+  }
+]

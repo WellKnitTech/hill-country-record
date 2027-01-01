@@ -1,0 +1,17 @@
+{
+  "agenda_2026-11-23.pdf": {
+    "url": "https://legacy.co.kerr.tx.us/commcrt/agenda/2026/2026-11-23%20Agenda.pdf",
+    "bytes": 13749934,
+    "sha256": "e16ffe03a79710547c1cff497fd5e6356670bffb870e7c82735b30bac800d1b9"
+  },
+  "minutes_2026-11-23.pdf": {
+    "url": "https://legacy.co.kerr.tx.us/commcrt/minutes/2026/2026-11-23_REGULAR_MEETING-(CCO).pdf",
+    "bytes": 288112,
+    "sha256": "28cdd3285802cca999671343c990b5c3eb24c239fbb6562bbfc11ac15501b579"
+  },
+  "agenda_2026-12-28.pdf": {
+    "url": "https://legacy.co.kerr.tx.us/commcrt/agenda/2026/2026-12-28%20Agenda.pdf",
+    "bytes": 1634307,
+    "sha256": "87a4c1d87eea205b745633631f8856d82c04f69b458fa508381df2e4f15cde33"
+  }
+}

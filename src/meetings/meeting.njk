@@ -1,0 +1,14 @@
+---
+pagination: { data: "meetings", size: 1, alias: "meeting", addAllPagesToCollections: true }
+permalink: "/meetings/{{ meeting.id }}/"
+layout: base.njk
+eleventyComputed: { title: "meeting.body + ' — ' + meeting.date" }
+---
+<h2>{{ meeting.body }} — {{ meeting.date }}</h2>
+<p>Status: {{ meeting.status }}{% if meeting.missing %} · Missing: {{ meeting.missing | join(', ') }}{% endif %}</p>
+{% if meeting.decisions.length %}<h3>Decisions</h3>
+<table><thead><tr><th>#</th><th>Decision</th><th>Outcome</th><th>Votes</th></tr></thead><tbody>
+{% for d in meeting.decisions %}<tr><td>{{ d.order_no }}</td><td>{{ d.title }}</td><td>{{ d.outcome }}</td>
+<td><ul>{% for v in d.votes %}<li>{{ v.official_id }}: {{ v.value }}</li>{% endfor %}</ul></td></tr>{% endfor %}
+</tbody></table>{% endif %}
+<p>Provenance: <a href="{{ meeting.provenance.source_url }}">{{ meeting.provenance.source_url }}</a> · fetched {{ meeting.provenance.fetched_at }} · SHA-256 {{ meeting.provenance.sha256 }}</p>

@@ -1,0 +1,10 @@
+---
+layout: base.njk
+title: Home
+---
+<h2>Counties (HCA 17, priority order)</h2>
+<table><thead><tr><th>Priority</th><th>County</th><th>Status</th></tr></thead><tbody>
+{% for c in counties %}<tr><td>{{c.priority}}</td><td>{{c.name}}</td><td>{{c.status}}</td></tr>{% endfor %}
+</tbody></table>
+<h2>Meetings ({{ meetings.length }})</h2>
+<ul>{% for m in meetings %}<li><a href="{{ ('/meetings/'+m.id+'/') | url }}">{{m.body}} — {{m.date}} ({{m.status}})</a></li>{% endfor %}</ul>

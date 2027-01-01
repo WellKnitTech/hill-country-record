@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if title %}{{title}} — {% endif %}Hill Country Record</title><link rel="stylesheet" href="{{ '/css/site.css' | url }}">
+<link rel="stylesheet" href="{{ '/pagefind/pagefind-ui.css' | url }}"><script src="{{ '/pagefind/pagefind-ui.js' | url }}" defer></script></head>
+<body><a class="skip" href="#main">Skip to content</a><header><h1><a href="{{ '/' | url }}">Hill Country Record</a></h1>
+<div id="search" aria-label="Site search"></div><script>window.addEventListener('DOMContentLoaded',()=>{new PagefindUI({element:"#search",showSubResults:true});});</script></header>
+<main id="main">{{ content | safe }}</main><footer><p>Public-record data only. Sample Kerr County data only until QA gate passes.</p></footer></body></html>

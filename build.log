@@ -1,0 +1,47 @@
+npm warn Unknown user config "allowScripts". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm notice run hill-country-record@0.1.0 build
+npm notice run npm run validate && eleventy && pagefind --site _site
+npm warn Unknown env config "allowscripts". This will error in a future major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown user config "allowScripts". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm notice run hill-country-record@0.1.0 validate
+npm notice run python3 scripts/validate.py
+VALID data/kerr-county/meetings/3fa85f64-5717-4562-b3fc-2c963f66afa6.json
+[11ty] Writing ./_site/llms.txt from ./src/llms.txt.njk
+[11ty] Writing ./_site/index.html from ./src/index.njk
+[11ty] Writing ./_site/meetings/3fa85f64-5717-4562-b3fc-2c963f66afa6/index.html from ./src/meetings/meeting.njk
+[11ty] Copied 1 Wrote 3 files in 0.05 seconds (v3.2.0)
+
+Running Pagefind v1.6.0 (Extended)
+Running from: "/opt/data/kanban/boards/hill-country-record/workspaces/t_e2906ed7/hill-country-record"
+Source:       "_site"
+Output:       "_site/pagefind"
+
+[Walking source directory]
+Found 2 files matching **/*.{html}
+
+[Parsing files]
+Did not find a data-pagefind-body element on the site.
+↳ Indexing all <body> elements on the site.
+
+[Reading languages]
+Discovered 1 language: en
+
+[Building search indexes]
+Total: 
+  Indexed 1 language
+  Indexed 2 pages
+  Indexed 94 words
+  Indexed 0 filters
+  Indexed 0 sorts
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  Pagefind found references to the Default UI (pagefind-ui.js)           │
+│  on your site. The Default UI is supported and will continue            │
+│  to work.                                                               │
+│                                                                         │
+│  As of 1.5.0, if you are setting up a new integration, use the          │
+│  Component UI instead. It includes a search modal, better               │
+│  accessibility and customization: https://pagefind.app/docs/search-ui/  │
+└─────────────────────────────────────────────────────────────────────────┘
+
+Finished in 0.014 seconds

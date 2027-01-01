@@ -1,0 +1,7 @@
+---
+permalink: llms.txt
+eleventyExcludeFromCollections: true
+---
+# Hill Country Record
+{% for m in meetings %}- {{ m.body }} {{ m.date }}: {{ ('/meetings/'+m.id+'/') | url }}
+{% endfor %}

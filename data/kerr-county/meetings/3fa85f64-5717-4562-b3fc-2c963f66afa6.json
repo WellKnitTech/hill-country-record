@@ -1,0 +1,56 @@
+{
+  "id": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+  "entity_id": "kerr-county-commissioners-court",
+  "county_id": "kerr-county",
+  "date": "2026-12-28",
+  "body": "Kerr County Commissioners Court",
+  "status": "provisional",
+  "missing": [
+    "minutes"
+  ],
+  "agenda_url": "https://www.co.kerr.tx.us/AgendaCenter/Example-Agenda-2026-12-28.pdf",
+  "minutes_url": null,
+  "video_url": "https://www.co.kerr.tx.us/Example-Video-2026-12-28",
+  "decisions": [
+    {
+      "id": "kcc-2026-12-28-001",
+      "order_no": 1,
+      "title": "Approve December 28, 2026 meeting agenda",
+      "mover": "Judge Example",
+      "seconder": "Commissioner Example",
+      "votes": [
+        {
+          "official_id": "kerr-county-judge-example",
+          "value": "for"
+        },
+        {
+          "official_id": "kerr-county-commissioner-p1-example",
+          "value": "for"
+        },
+        {
+          "official_id": "kerr-county-commissioner-p2-example",
+          "value": "unknown"
+        }
+      ],
+      "amount": null,
+      "outcome": "approved",
+      "agenda_page": 1,
+      "minutes_page": null,
+      "video_ts": 42,
+      "confidence": 0.9,
+      "qa_by": "example-qa"
+    }
+  ],
+  "provenance": {
+    "source_url": "https://www.co.kerr.tx.us/AgendaCenter/Example-Agenda-2026-12-28.pdf",
+    "fetched_at": "2026-12-29T14:05:00Z",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "bytes": 123456,
+    "licence": "Public record \u2014 Texas Open Meetings Act",
+    "robots_checked": "2026-12-29",
+    "transcript_model": null,
+    "extraction_model": "hal0/coder",
+    "qa_by": "example-qa",
+    "qa_at": "2026-12-30T09:00:00Z"
+  }
+}
