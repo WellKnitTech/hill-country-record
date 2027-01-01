@@ -1,0 +1,26 @@
+{
+  "agenda_2026-11-23.pdf": {
+    "bytes": 13749934,
+    "date": "2026-11-23",
+    "etag": "\"d1ceae-6607f1e327400\"",
+    "fetched_at": "2027-01-01T07:56:46.465876Z",
+    "kind": "agenda",
+    "last_modified": "Tue, 17 Nov 2026 20:55:44 GMT",
+    "licence": "Public record - Texas Open Meetings Act",
+    "robots_checked": "2027-01-01",
+    "sha256": "e16ffe03a79710547c1cff497fd5e6356670bffb870e7c82735b30bac800d1b9",
+    "url": "https://legacy.co.kerr.tx.us/commcrt/agenda/2026/2026-11-23%20Agenda.pdf"
+  },
+  "minutes_2026-11-23.pdf": {
+    "bytes": 288112,
+    "date": "2026-11-23",
+    "etag": "\"46570-66342b7fbfc80\"",
+    "fetched_at": "2027-01-01T07:56:47.626873Z",
+    "kind": "minutes",
+    "last_modified": "Wed, 23 Dec 2026 01:07:46 GMT",
+    "licence": "Public record - Texas Open Meetings Act",
+    "robots_checked": "2027-01-01",
+    "sha256": "28cdd3285802cca999671343c990b5c3eb24c239fbb6562bbfc11ac15501b579",
+    "url": "https://legacy.co.kerr.tx.us/commcrt/minutes/2026/2026-11-23_REGULAR_MEETING-(CCO).pdf"
+  }
+}
